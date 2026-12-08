@@ -82,7 +82,6 @@ pdf-redact/
 ├── app.py                      # Flask web application
 ├── redact_generic.py           # Main redaction engine
 ├── redact_financial_details.py # Enhanced privacy features
-├── redact_transactions.py      # Legacy AMEX-specific redaction
 ├── provider_config.py          # Provider configurations
 ├── requirements.txt            # Python dependencies
 ├── Procfile                    # Process config (used by Railway)
