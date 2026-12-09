@@ -8,7 +8,6 @@ import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 from werkzeug.utils import secure_filename
-from redact_transactions import redact_transactions
 from redact_generic import redact_pdf_generic
 from redact_financial_details import redact_barclaycard_with_privacy, redact_amex_with_privacy
 from redact_barclaycard import redact_barclaycard

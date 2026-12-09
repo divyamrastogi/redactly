@@ -45,10 +45,6 @@ The application uses a modular architecture with provider-specific configuration
   - `detect_provider()`: Auto-detection based on PDF content
   - Flexible date, currency, and section header patterns
 
-- **redact_transactions.py**: Legacy AMEX-specific redaction (LEGACY)
-  - Original implementation for AMEX statements only
-  - Still available for backward compatibility
-
 - **redact.py**: Older implementation (appears to be superseded)
 
 ## Key Implementation Details
